@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on full-stack web applications and civic-tech tools for communities across South Sudan and beyond, looking to collaborate on projects at the intersection of web development, civic tech, and storytelling — right now I'm learning enterprise web development, so feel free to ask me about web development, digital communications, graphic design, or ghostwriting, and as a fun fact, I write poetry and build software with the same instinct: structure first, then make it human.
+Software Engineering student @ALU | Mastercard Foundation Scholar | Full-stack dev & graphic designer building impactful tech across Africa 🌍💻
 
 
 # 💻 Tech Stack:
